@@ -1,0 +1,9 @@
+
+body{ font-family: Arial, sans-serif; padding: 16px; }
+.container{ max-width: 900px; margin: auto; }
+.nav{ margin-bottom: 16px; }
+input, select { padding: 6px; margin: 6px 0; }
+.errs{ background:#ffe6e6; padding:8px; margin-bottom:8px }
+table{ width:100%; border-collapse: collapse; margin-top:12px }
+th, td{ padding:8px; border:1px solid #ddd; text-align:left }
+button{ padding:8px 12px; margin-top:8px }
